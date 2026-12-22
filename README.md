@@ -9,10 +9,8 @@
 ![](https://github-readme-streak-stats.herokuapp.com/?user=lehoang281105&theme=graywhite&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=lehoang281105&theme=graywhite&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
 
-## 🏆GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=lehoang281105&theme=flat&no-frame=false&no-bg=true&margin-w=4)
 
-### 😂Random Dev Meme
+### 😂
 <img src="https://i.programmerhumor.io/2026/12/8ee302b82769db0ab16a2b34971e86850dc93271b6f5041e38dc236c45f46739.jpeg" width="512px"/>
 
 ---
