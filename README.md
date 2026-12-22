@@ -1,3 +1,8 @@
+### Hi, I'm Le Huy Hoang 👋
+Fourth-year IT Student at **Posts and Telecommunications Institute of Technology (PTIT)** focused on building practical **Full-stack Web & Mobile** applications.
+
+- 🔭 Currently focusing on **TypeScript, React / Next.js, React Native, Node.js, FastAPI & Docker**
+- 📫 Contact: **lehoang281105@gmail.com**
 
 ## 🌐Socials
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)]([https://facebook.com/Hoàng Lê](https://www.facebook.com/hoang.le.493378/)) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)]([https://instagram.com/ gnaohf](https://www.instagram.com/gnaohf/)) 
@@ -9,9 +14,14 @@
 ![](https://github-readme-streak-stats.herokuapp.com/?user=lehoang281105&theme=graywhite&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=lehoang281105&theme=graywhite&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
 
+### 🚀 Featured Projects
+- **[TripMate](https://github.com/ThieuMinhDuy/TravelLakoFE_WEB)** — AI-assisted travel planning Webapp (`React Native`, `TypeScript`, `Zustand`, `React Query`). Built discovery, filtering, reviews, favorites, travel diary flows, and API error/upload standardization.
+- **[HealthHub](https://github.com/lehoang281105/link-repo)** — Microservices clinic management platform (`React 19`, `Node.js`, `Docker Compose`, `OpenAPI`, `Newman`). Containerized multi-service architecture, automated API testing, and VPS deployment.
+- **[MASS_CHATBOT](https://github.com/lehoang281105/link-repo)** — Multi-tenant RAG chatbot platform (`FastAPI`, `PostgreSQL`, `Qdrant`, `LangGraph`, `React`). Integrated Facebook Messenger webhooks for real-time messaging.
+
 
 ### 😂
-<img src="https://i.programmerhumor.io/2026/12/8ee302b82769db0ab16a2b34971e86850dc93271b6f5041e38dc236c45f46739.jpeg" width="512px"/>
+<img src="https://i.programmerhumor.io/2026/12/8ee302b82769db0ab16a2b34971e86850dc93271b6f5041e38dc236c45f46739.jpeg" width="256px"/>
 
 ---
 [![](https://visitcount.itsvg.in/api?id=lehoang281105&icon=0&color=4)](https://visitcount.itsvg.in)
